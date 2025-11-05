@@ -1,0 +1,8 @@
+version: '3'
+services:
+  web:
+    image: cloud-app
+    deploy:
+      replicas: 3
+    ports:
+      - "8080:8080"
